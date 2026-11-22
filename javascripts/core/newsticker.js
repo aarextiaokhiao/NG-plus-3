@@ -622,7 +622,6 @@ function updateGhostlyNewsArray() {
 	["And then the guy turned himself into a pickle ghost. Funniest moment I've ever seen.", true, "gn38"],
 	['"ghosts arent scary" ~ Aaron Cook', true, "gn40"],
 	["There are actually no anti-ghosts because ghosts are made of ghostly matter.", true, "gn41"],
-	["Are we living in ghostly universe or anti-ghostly universe?", true, "gn42"],
 	["New matter discovered. Ghostly Matter! The scientists who discovered it were already dead.", true, "gn43"],
 	["Florida man attempts to write down his antimatter. When finishes, he finds out he's a ghost.", true, "gn44"],
 	["Do you know that ghosts came from Ghostify? Absolutely not.", true, "gn45"],
@@ -680,6 +679,7 @@ function updateGhostlyNewsArray() {
 	["Scientists predicted after the fate of the world, ghosts will silently inhabit our world.", true, "gn98"],
 
 	//["placeholder", false, "gn39"],
+	//["placeholder", false, "gn42"],
 	//["placeholder", false, "gn48"],
 	]
 }
