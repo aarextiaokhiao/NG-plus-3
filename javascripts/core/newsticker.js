@@ -405,7 +405,7 @@ newsArray = [//always true
 ["To do for the next update: Procrastinate, procrastinate, procrastinate, do a small development build, ...", "mod.ngp3", "am207"],
 ['In NG+3.1, everyone is a speed runner', "mod.ngp3", "am209"],
 ["Coming soon: NG+Pi. ETA: We don't have a release date. There is a possibility that it takes infinite time.", "mod.ngp3", "am210"],
-["Pfft, screw Gravity Dimensions! *slide whistle effect*", "hasAch('ng3p88')", "am211"],
+["Pfft, screw Gravity Dimensions! *slide whistle effect*", true, "am211"],
 ["NG-5 is being worked on! Now with 100% less matter.", "inNGM(3)", "am212"],
 ["The Anti-Grind Research Lab is currently looking for another exploit. The estimated amount of time will be about 7 months. Why can’t they just play the game normally? Nobody knows.", true, "am213"],
 ["How come NG++ and NG+++ add content, while NG+4 is simply a boost?", "aarMod.ngp4V != undefined", "am215"],
