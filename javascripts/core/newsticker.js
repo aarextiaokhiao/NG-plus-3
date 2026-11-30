@@ -482,7 +482,7 @@ newsArray = [//always true
 ["The winner is you!", "hasBadge('p3_end')", "am263"],
 ["Due to annihilation between matter and antimatter, grass got obliterated.", true, "am269"],
 ["Developer of Ranks here... ~ Aarex", true, "am270"],
-["Matter ants are most wanted in the duplicant domination.", "hasAch('ng3p35')", "am77"],
+["Matter ants are most wanted in our nanofield anthill.", "hasAch('ng3p35')", "am77"],
 ["In 1,752 AM.A, the Nanofield solider ants declared war against Mattertopia's ant colony. One big crunch later, Mattertopia won the battle.", "hasAch('ng3p35')", "am137"],
 ["7/27 WHEN YOU SEE ANTIMATTER", true, "am195"],
 ["By then, antimatter rays would pass through your body.", "PHOTON.unlocked() && ghSave.photons.amt.gte(1e10)", "am286"],
