@@ -494,7 +494,7 @@ newsArray = [//always true
 ["Antimattery, you have been eliminated. ~ Anti-Announcer", true, "am262"],
 ["Does something doesn't exist, or is it antimatter?", true, "am266"],
 ["When antimatter is really anti to all matterkind.", true, "am271"],
-["Mattery is up for elimination. Vote to eliminate one contestant. ~ Anti-Announcer", true, "am278"],
+["Mattery is up for elimination. Vote to eliminate a contestant. ~ Anti-Announcer", true, "am278"],
 
 /* PLACEHOLDER
 ["[placeholder]", false, "am253"],
