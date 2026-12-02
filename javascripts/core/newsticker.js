@@ -635,7 +635,6 @@ function updateGhostlyNewsArray() {
 	["I wonder where all of lost news were broadcasted from...", true, "gn54"],
 	["'now i know why i can't get access to the ghostly news!' - usavictor", true, "gn55"],
 	["Ghostify is just Quantum but spooky.", true, "gn56"],
-	["Ghosts lie forever in an invisible zone. Humans couldn't observe of ghosts.", true, "gn57"],
 	["GHOST IS YOU", true, "gn58"],
 	["Error 404: Ghost Matter not found", true, "gn59"],
 	["A ghost forget how to read a invisible paper!", true, "gn60"],
@@ -681,6 +680,7 @@ function updateGhostlyNewsArray() {
 	//["placeholder", false, "gn39"],
 	//["placeholder", false, "gn42"],
 	//["placeholder", false, "gn48"],
+	//["placeholder", false, "gn57"],
 	]
 }
 
