@@ -613,7 +613,7 @@ function updateGhostlyNewsArray() {
 	["Sorry, but ghosts can't touch grass... Only a feeling.", true, "gn29"],
 	["Ghosts found out that Radioactive Decays don't decay ghosts!", "getRadioactiveDecays() >= 1", "gn30"],
 	["Ghosts discovered that some particles are ghostly!", true, "gn31"],
-	["Ghosts don't know how to write more news. They decided to stop it for today.", true, "gn32"],
+	["Ghosts don't know how to write news, because they can't hold a pen.", true, "gn32"],
 	["Ghosts aren't fooling you. They spook you.", true, "gn33"],
 	["Ghosts discovered the lost realm underneath the graveyard.", true, "gn34"],
 	["Are you afraid of a big ghost monster?", true, "gn35"],
