@@ -677,8 +677,8 @@ function updateGhostlyNewsArray() {
 	["oooOOOoooOOOoooOOOoooOOOoooOOOoooOOOoooOOOoooOOO", true, "gn97"],
 	["Scientists predicted that after doomsday, ghosts would mysteriously take over.", true, "gn98"],
 	["Breaking news! Researchers found out ghostification is already inevitable for people around the world!", true, "gn39"],
+	["Excuse me... Why are there zimp, cern omghos in the world?", true, "gn42"],
 
-	//["placeholder", false, "gn42"],
 	//["placeholder", false, "gn48"],
 	//["placeholder", false, "gn57"],
 	]
