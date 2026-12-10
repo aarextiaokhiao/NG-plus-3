@@ -496,7 +496,7 @@ newsArray = [//always true
 ["When antimatter is really anti to all matterkind.", true, "am271"],
 ["Mattery is up for elimination. Vote to eliminate a contestant. ~ Anti-Announcer", true, "am278"],
 ["Matter... Antimatter... There's a third option for your research: Fomatter.", true, "am253"],
-["Antimatter invasion incoming in your agside, next totrian.", true, "am285"],
+["Antimatter invasion will come ag your house, at next totrian.", true, "am285"],
 
 /* PLACEHOLDER
 ["[placeholder]", false, "am287"],
