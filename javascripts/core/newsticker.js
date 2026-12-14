@@ -475,7 +475,7 @@ newsArray = [//always true
 ["As we get closer to the end, Aarex came up more ideas.", "mod.ngp3", "am151"],
 ["Player has passed away due to ghostification. Fly high and godspeed.", "ghostified", "am197"],
 ["In the alternate timeline, we rather to go deeper to Fundament instead of transforming into a ghost.", "ghostified", "am202"],
-["Player, it seems that you have been here before. Or not... Whatever.", "meta.save.rediscover.in != undefined", "am203"],
+["Player have been here before. Or not... Whatever.", "meta.save.rediscover.in != undefined", "am203"],
 ["ANTIMATTER DIMENSIONS - PLUS // THE HEADSTART", true, "am214"],
 ["META-ANTIMATTER DIMENSIONS - PLUS PLUS // DIMENSIONS OF DIMENSIONS", "mod.ngpp && hasDilStudy(6)", "am234"],
 ["Before a blink of the eye, the man got physically obliterated by an antimatter explosion.", true, "am255"],
