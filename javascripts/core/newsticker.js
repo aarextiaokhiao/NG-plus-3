@@ -419,7 +419,6 @@ newsArray = [//always true
 ["So, Spelpotatis is trying to beat me by news tickers, I will not stop until I win.", true, "am223"],
 ["[Insert a news ticker which would cause an armageddon, but doesn't really happen due to: I am being restricted in your computer. Computers can't do real life stuff, unless they are robots.]", true, "am224"],
 ["Alright. My news tickers have too many stuff made by Aarex. If you wish for a lucky moment, click me to split into 2.", true, "am225"],
-["Alright. Time for you to become a ghost, kiddo. You have enough power in Big Rips. With the power of my permafrost bones, because I am Dry Bo- Wait. Why can't I use that anymore? *Looks at mirror.* You gonna kidding me... I got transformed permanently, yet again... When this transformation chaos has to stop?!?!", true, "am226"],
 ["With a lot of variations mixed up, the Replicanti disease begins to grow superexponentially. Our predictions were wrong. Replicantis will invade us in about a minute, causing a ZK-Type Omniverse Destruction scenario. We must hide into our bunkers.", "player.replicanti.unl", "am227"],
 ["We the people, declare independence on matters.", true, "am221"],
 ["You have e3.523 DCe unmeta-antimatter, which causes a e1.762 DCex expansion to real-life.", "mod.ngp3", "am230"],
@@ -499,6 +498,7 @@ newsArray = [//always true
 ["Antimatter invasion will come ag your house, at next full bonk.", true, "am285"],
 
 /* PLACEHOLDER
+["[placeholder]", false, "am226"],
 ["[placeholder]", false, "am287"],
 ["[placeholder]", false, "am288"],
 ["[placeholder]", false, "am289"],
