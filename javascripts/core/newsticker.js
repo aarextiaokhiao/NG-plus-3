@@ -470,7 +470,7 @@ newsArray = [//always true
 ["Bosonic Lab has been disestablished due to complications.", "WZ_BOSONS.unlocked()", "am140"],
 ["Co-developer of Incremental Mass (not classic) here... ~ Aarex", "mod.ngp3", "am142"],
 ["Imagine Aarex happy after all of reworking, rebalancing, and creativity...", "mod.ngp3", "am149"],
-["As we get closer to the end, Aarex came up more ideas.", "mod.ngp3", "am151"],
+["Rule Aarex: When developers run out of ideas, Aarex thought of more ideas.", "mod.ngp3", "am151"],
 ["Player has passed away due to ghostification. Fly high and godspeed.", "ghostified", "am197"],
 ["In the alternate timeline, we rather to go deeper to Fundament instead of transforming into a ghost.", "ghostified", "am202"],
 ["Player have been here before. Or not... Whatever.", "meta.save.rediscover.in != undefined", "am203"],
