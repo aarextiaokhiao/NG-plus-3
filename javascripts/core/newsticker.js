@@ -495,9 +495,9 @@ newsArray = [//always true
 ["Mattery is up for elimination. Vote to eliminate a contestant. ~ Anti-Announcer", true, "am278"],
 ["Matter... Antimatter... There's a third option for your research: Gapomatter.", true, "am253"],
 ["Antimatter invasion will come ag your house, at next full trian.", true, "am285"],
+["In another world, there exists Gapton.", 'hasMasteryStudy("d7")', "am226"],
 
 /* PLACEHOLDER
-["[placeholder]", false, "am226"],
 ["[placeholder]", false, "am277"],
 ["[placeholder]", false, "am287"],
 ["[placeholder]", false, "am288"],
