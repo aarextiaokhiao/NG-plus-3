@@ -665,7 +665,7 @@ function updateGhostlyNewsArray() {
 	["How did infinite ghosts suddenly manifest?!", "ghostified && ghSave.ghostParticles.gte(Number.MAX_VALUE)", "gn85"],
 	["Maybe we haven't ask ghosts nicely enough...", true, "gn86"],
 	["Our lives ever change since we turn into ghosts.", true, "gn87"],
-	["Ghosts have discovered a new fear: being caught by photons!", "PHOTON.unlocked()", "gn88"],
+	["Ghosts have discovered a new fear: being caught by gamma rays!", "PHOTON.unlocked()", "gn88"],
 	["Billions of people have passed away due to the invasion of ghostification.", true, "gn89"],
 	["Medical ghosts reported that a new pill curing ghostification is on market. They panicked as like they vanish.", true, "gn90"],
 	["I'm sorry, but ghosts have been diagonsed with invisibosis.", true, "gn91"],
