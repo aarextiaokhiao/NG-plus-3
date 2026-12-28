@@ -651,7 +651,7 @@ function updateGhostlyNewsArray() {
 	["Ghosts are hiding for a secret plan about ghost transformation curses to the developers.", true, "gn71"],
 	["A detective ghost, Ms. Koolka, has disappeared. The team is currently investigating to see he's gone from existence.", "hasAch('ng3p81')", "gn72"],
 	["I have a secret. It's about ghosts living in the afterlife after normal gho- *get paralyzed.*", true, "gn73"],
-	["Staff realized that the ghost bodies of developers aren't real.", true, "gn74"],
+	["Staff realized that the ghost developers are absent from work.", true, "gn74"],
 	["Ghost's note: Research how ghosts didn't appear.", true, "gn75"],
 	["Ghosty has been eliminated with 2,763 votes.", true, "gn76"],
 	["A ghost truck has crashed due to not being visible enough to see debris.", true, "gn77"],
