@@ -496,7 +496,7 @@ newsArray = [//always true
 ["Matter... Antimatter... There's a third option for your research: Gapmatter.", true, "am253"],
 ["Antimatter invasion will come ag your house, at next full trian.", true, "am285"],
 ["In another mod, there exist Gaptons replacing Positrons.", 'hasMasteryStudy("d7")', "am226"],
-["NG+3 development will shutdown in 5 update hours.", "mod.ngp3", "am277"],
+["NG+3 development will shutdown in 3 updates and 0.208 daily update builds.", "mod.ngp3", "am277"],
 
 /* PLACEHOLDER
 ["[placeholder]", false, "am287"],
